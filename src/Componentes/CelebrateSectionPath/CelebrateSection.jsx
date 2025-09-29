@@ -12,9 +12,15 @@ const CelebrateSection = () => {
         <MsgCelebrateSection />
         <CelebrateSectionGrelha />
 
-        <div className="mt-25 pl-85 ">
-          <div className=" text-center items-center w-190 justify-center bnt h-20  py-1 mt-20 rounded-r-full">
-            <h1 className="text-5xl font-bold text-violet-300 py-3 ">
+        <div className="mt-25 flex  justify-right  ">
+
+           <div className="w-122">
+                  {/* Div fantasma */}
+           </div>
+           
+           <div>
+          <div className=" text-center items-center w-190 justify-center bnt h-20  py-1 mt-0 rounded-r-full">
+            <h1 className="text-5xl font-bold text-violet-100 py-3 ">
               Por Que Comprar de Nós?
             </h1>
           </div>
@@ -32,13 +38,14 @@ const CelebrateSection = () => {
             <p className="text-2xl">
             Nossos Princípios Florescem em Cada Buquê
             </p><Rose />
+            </div>
           </div>  
         </div>
         <div className="bnt flex text-center items-center w-210 justify-center h-15  py-3 mt-5 rounded-r-full">
            <p className="text-2xl">Delivery, levando a emoção do presente até você.</p>
            <Truck className="relative  w-8 h-8 ml-10" /> 
         </div>   
-
+  
         
       </div>
     </div>

@@ -2,7 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap");
 
 body {
-  background-color: whitesmoke;
+  background-color: white;
   height: 5300px;
 }
 .navheader{
@@ -58,7 +58,7 @@ body {
 
 .text-gradient-florize {
   /* Define o gradiente de fundo */
-  background-image: linear-gradient(to right, rgb(223, 150, 220), rgb(155, 4, 255));
+  background-image: linear-gradient(to right, rgb(223, 150, 220), rgb(248, 238, 255));
   /* Recorta o fundo para que apareça apenas no texto */
   -webkit-background-clip: text;
   background-clip: text;
@@ -75,7 +75,7 @@ body {
 }
 
 .bnt {
-  @apply bg-gradient-to-r from-pink-400 to-violet-600  hover:bg-pink-700 transition duration-300;
+  @apply bg-pink-500  hover:bg-pink-600 transition duration-300 active:bg-pink-700 text-white;
 }
 .heropg-bnt{
   @apply  hover:bg-pink-700 transition duration-300 mt-8 px-6 py-2 bg-pink-600 text-white font-bold rounded-full  mr-4

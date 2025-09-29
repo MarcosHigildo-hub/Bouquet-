@@ -13,7 +13,7 @@ const MsgCelebrateSection = () => {
           florir. De pequenos gestos a grandes comemorações, temos o buquê
           perfeito para tornar seus dias e ocasiões inesquecíveis."
         </p>
-        <button className="bnt rounded-2xl px-10 my-2">Efeituar Compra</button>
+        <button className="bnt rounded-2xl px-10 my-2 py-2">Efeituar Compra</button>
       </div>
     </div>
   );

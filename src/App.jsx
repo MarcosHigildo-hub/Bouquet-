@@ -1,18 +1,23 @@
 import React from "react";
-import Header from "./Componentes/header";
-import Heropg from "./Componentes/Heropg";
-import Detalhes from "./Componentes/Detalhes";
-import HeroSegundo from "./Componentes/HeroSegundo";
-import CelebrateSection from "./Componentes/CelebrateSection";
+import CelebrateSection from "./Componentes/CelebrateSectionPath/CelebrateSection";
+import Home from "./Componentes/Header/Home";
+import Headline from "./Componentes/HeadlinePath/Headline"
+import Footer from "./Componentes/footerPath/Footer"
+import CounterDiv from "./Componentes/PartnerPath/CounterDiv";
+import HeaderSegundo from "./Componentes/PartnerPath/HeaderSegundo"
+import Cards from "./Componentes/CardPath/Cards";
+
 
 const App = () => {
   return (
     <div>
-      <Header /> {/**1 */}
-      <Heropg />
-      <Detalhes />
-      <HeroSegundo />
-      <CelebrateSection />
+      <Home />
+      <Headline />
+      <HeaderSegundo />
+      <CounterDiv />
+      <Cards />
+      <CelebrateSection /> 
+      <Footer />
     </div>
   );
 };
